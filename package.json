@@ -1,0 +1,19 @@
+{
+  "name": "cc.dingemans.bigibas123.pixels",
+  "displayName": "Free pixels",
+  "version": "1.0.0",
+  "license": "MIT-0",
+  "licensesUrl": "https://opensource.org/license/mit-0",
+  "author": {
+    "name": "bigibas123",
+    "url": "https://github.com/bigibas123/"
+  },
+  "unity": "2022.3",
+  "description": "Collection of single pixels of some usefull colours",
+  "vpmDependencies": {
+  },
+  "url": "https://github.com/bigibas123/Pixels.git",
+  "legacyFolders": {},
+  "legacyFiles": {},
+  "legacyPackages": []
+}
